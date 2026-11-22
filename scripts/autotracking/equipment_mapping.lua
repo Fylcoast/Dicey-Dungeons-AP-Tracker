@@ -31,7 +31,7 @@ EQUIPMENT_MAPPING = {
         ['witch'] = { ['episode'] = { 1, 2, 3, 4, 6 }, ['location_types'] = { 'chest', 'shop' }, },
         ['jester'] = { ['episode'] = {}, ['location_types'] = {}, },
     },
-    ['battleaxe,nudge'] = {
+    ['battleaxenudge'] = {
         ['warrior'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['thief'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['robot'] = { ['episode'] = {}, ['location_types'] = {}, },
@@ -231,7 +231,7 @@ EQUIPMENT_MAPPING = {
         ['witch'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['jester'] = { ['episode'] = {}, ['location_types'] = {}, },
     },
-    ['bumpblade,spatula'] = {
+    ['bumpbladespatula'] = {
         ['warrior'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['thief'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['robot'] = { ['episode'] = {}, ['location_types'] = {}, },
@@ -279,7 +279,7 @@ EQUIPMENT_MAPPING = {
         ['witch'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['jester'] = { ['episode'] = { 1, 4, 6 }, ['location_types'] = { 'chest' }, },
     },
-    ['callforbackupinventor?'] = {
+    ['callforbackupinventor_q'] = {
         ['warrior'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['thief'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['robot'] = { ['episode'] = {}, ['location_types'] = {}, },
@@ -295,7 +295,7 @@ EQUIPMENT_MAPPING = {
         ['witch'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['jester'] = { ['episode'] = { 1, 4, 6 }, ['location_types'] = { 'chest' }, },
     },
-    ['callforbackuprobot?'] = {
+    ['callforbackuprobot_q'] = {
         ['warrior'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['thief'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['robot'] = { ['episode'] = {}, ['location_types'] = {}, },
@@ -311,7 +311,7 @@ EQUIPMENT_MAPPING = {
         ['witch'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['jester'] = { ['episode'] = { 1, 4, 6 }, ['location_types'] = { 'chest' }, },
     },
-    ['callforbackupthief?'] = {
+    ['callforbackupthief_q'] = {
         ['warrior'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['thief'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['robot'] = { ['episode'] = {}, ['location_types'] = {}, },
@@ -327,7 +327,7 @@ EQUIPMENT_MAPPING = {
         ['witch'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['jester'] = { ['episode'] = { 1, 4, 6 }, ['location_types'] = { 'chest' }, },
     },
-    ['callforbackupwarrior?'] = {
+    ['callforbackupwarrior_q'] = {
         ['warrior'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['thief'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['robot'] = { ['episode'] = {}, ['location_types'] = {}, },
@@ -343,7 +343,7 @@ EQUIPMENT_MAPPING = {
         ['witch'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['jester'] = { ['episode'] = { 1, 4, 6 }, ['location_types'] = { 'chest' }, },
     },
-    ['callforbackupwitch?'] = {
+    ['callforbackupwitch_q'] = {
         ['warrior'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['thief'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['robot'] = { ['episode'] = {}, ['location_types'] = {}, },
@@ -423,7 +423,7 @@ EQUIPMENT_MAPPING = {
         ['witch'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['jester'] = { ['episode'] = { 2 }, ['location_types'] = { 'shop' }, },
     },
-    ['chocolatecookie,spatula'] = {
+    ['chocolatecookiespatula'] = {
         ['warrior'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['thief'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['robot'] = { ['episode'] = {}, ['location_types'] = {}, },
@@ -447,7 +447,7 @@ EQUIPMENT_MAPPING = {
         ['witch'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['jester'] = { ['episode'] = {}, ['location_types'] = {}, },
     },
-    ['claw,claw'] = {
+    ['clawclaw'] = {
         ['warrior'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['thief'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['robot'] = { ['episode'] = {}, ['location_types'] = {}, },
@@ -951,7 +951,7 @@ EQUIPMENT_MAPPING = {
         ['witch'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['jester'] = { ['episode'] = { 1, 2, 3, 4, 6 }, ['location_types'] = { 'shop' }, },
     },
-    ['hammer,bump'] = {
+    ['hammerbump'] = {
         ['warrior'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['thief'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['robot'] = { ['episode'] = {}, ['location_types'] = {}, },
@@ -1831,7 +1831,7 @@ EQUIPMENT_MAPPING = {
         ['witch'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['jester'] = { ['episode'] = {}, ['location_types'] = {}, },
     },
-    ['shortsword,shortsword'] = {
+    ['shortswordshortsword'] = {
         ['warrior'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['thief'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['robot'] = { ['episode'] = {}, ['location_types'] = {}, },
@@ -2103,7 +2103,7 @@ EQUIPMENT_MAPPING = {
         ['witch'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['jester'] = { ['episode'] = { 2 }, ['location_types'] = { 'shop' }, },
     },
-    ['staff,jugglingball'] = {
+    ['staffjugglingball'] = {
         ['warrior'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['thief'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['robot'] = { ['episode'] = {}, ['location_types'] = {}, },
@@ -2207,7 +2207,7 @@ EQUIPMENT_MAPPING = {
         ['witch'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['jester'] = { ['episode'] = {}, ['location_types'] = {}, },
     },
-    ['tazer,bump'] = {
+    ['tazerbump'] = {
         ['warrior'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['thief'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['robot'] = { ['episode'] = {}, ['location_types'] = {}, },
@@ -2255,7 +2255,7 @@ EQUIPMENT_MAPPING = {
         ['witch'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['jester'] = { ['episode'] = { 2 }, ['location_types'] = { 'shop' }, },
     },
-    ['toxicooze,slimeball'] = {
+    ['toxicoozeslimeball'] = {
         ['warrior'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['thief'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['robot'] = { ['episode'] = {}, ['location_types'] = {}, },
@@ -2311,7 +2311,7 @@ EQUIPMENT_MAPPING = {
         ['witch'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['jester'] = { ['episode'] = {}, ['location_types'] = {}, },
     },
-    ['venusflytrap,bump'] = {
+    ['venusflytrapbump'] = {
         ['warrior'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['thief'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['robot'] = { ['episode'] = {}, ['location_types'] = {}, },
@@ -2359,7 +2359,7 @@ EQUIPMENT_MAPPING = {
         ['witch'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['jester'] = { ['episode'] = { 1, 3, 4, 6 }, ['location_types'] = { 'shop' }, },
     },
-    ['whip,bump'] = {
+    ['whipbump'] = {
         ['warrior'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['thief'] = { ['episode'] = {}, ['location_types'] = {}, },
         ['robot'] = { ['episode'] = {}, ['location_types'] = {}, },
