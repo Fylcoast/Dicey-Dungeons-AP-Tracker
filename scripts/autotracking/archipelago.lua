@@ -474,6 +474,20 @@ function autoFill()
         end
     end
 
+    -- Goal
+    if SLOT_DATA["goal"] then
+        local goal = Tracker:FindObjectForCode("goal")
+        if goal then
+            goal.CurrentStage = SLOT_DATA["goal"]
+            if goal.CurrentStage == 1 and SLOT_DATA["episode_goal"] then
+                local episode_goal = Tracker:FindObjectForCode("episodegoal")
+                if episode_goal then
+                    episode_goal.AcquiredCount = SLOT_DATA["episode_goal"]
+                end
+            end
+        end
+    end
+
     -- Character
     if SLOT_DATA["character"] then
         local characterwarrior = Tracker:FindObjectForCode("characterwarrior")

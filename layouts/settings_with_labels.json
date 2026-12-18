@@ -132,6 +132,56 @@
             },
             {
                 "type": "group",
+                "header": "Goal Options",
+                "margin": "0,0,3,0",
+                "content": {
+                    "type": "array",
+                    "orientation": "vertical",
+                    "margin": "0,0",
+                    "content": [
+                        {
+                            "type": "array",
+                            "orientation": "horizontal",
+                            "margin": "0,0",
+                            "content": [
+                                {
+                                    "type": "item",
+                                    "item": "goal",
+                                    "max_height": 48,
+                                    "max_width": 48,
+                                    "margin": 4
+                                },
+                                {
+                                    "type": "text",
+                                    "text": "Goal",
+                                    "v_alignment": "center"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "array",
+                            "orientation": "horizontal",
+                            "margin": "0,0",
+                            "content": [
+                                {
+                                    "type": "item",
+                                    "item": "episodegoal",
+                                    "max_height": 48,
+                                    "max_width": 48,
+                                    "margin": 4
+                                },
+                                {
+                                    "type": "text",
+                                    "text": "Episode Goal",
+                                    "v_alignment": "center"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            },
+            {
+                "type": "group",
                 "header": "Location Options",
                 "margin": "0,0,3,0",
                 "content": {
@@ -463,6 +513,56 @@
                                 {
                                     "type": "text",
                                     "text": "Jester",
+                                    "v_alignment": "center"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            },
+            {
+                "type": "group",
+                "header": "Goal Options",
+                "margin": "0,0,3,0",
+                "content": {
+                    "type": "array",
+                    "orientation": "vertical",
+                    "margin": "0,0",
+                    "content": [
+                        {
+                            "type": "array",
+                            "orientation": "horizontal",
+                            "margin": "0,0",
+                            "content": [
+                                {
+                                    "type": "item",
+                                    "item": "goal",
+                                    "max_height": 48,
+                                    "max_width": 48,
+                                    "margin": 4
+                                },
+                                {
+                                    "type": "text",
+                                    "text": "Goal",
+                                    "v_alignment": "center"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "array",
+                            "orientation": "horizontal",
+                            "margin": "0,0",
+                            "content": [
+                                {
+                                    "type": "item",
+                                    "item": "episodegoal",
+                                    "max_height": 48,
+                                    "max_width": 48,
+                                    "margin": 4
+                                },
+                                {
+                                    "type": "text",
+                                    "text": "Episode Goal",
                                     "v_alignment": "center"
                                 }
                             ]
