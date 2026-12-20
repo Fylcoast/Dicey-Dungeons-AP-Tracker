@@ -63,6 +63,10 @@
             {
                 "name": "Episode Count",
                 "img": "images/shield.png"
+            },
+            {
+                "name": "Backstage",
+                "img": "images/characters/ladyluck.png"
             }
         ]
     },
