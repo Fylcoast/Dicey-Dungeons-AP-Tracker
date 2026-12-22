@@ -65,7 +65,11 @@
                 "img": "images/shield.png"
             },
             {
-                "name": "Backstage",
+                "name": "Backstage (One Bonus Round Required)",
+                "img": "images/characters/ladyluck.png"
+            },
+            {
+                "name": "Backstage (All Six Bonus Rounds Required)",
                 "img": "images/characters/ladyluck.png"
             }
         ]
